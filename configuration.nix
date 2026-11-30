@@ -416,8 +416,17 @@
   # nfttables
   # ============================================
 
-  networking.nftables.enable = true;
-  
+#  networking.nftables.enable = true;
+#  
+#  services.atftpd = {
+#    enable = true;
+#    root = "/home/dmitrj/OpenWRT";
+#  };
+
+
+
+
+
   # ============================================
   # NixOS version
   # ============================================
