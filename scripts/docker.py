@@ -6,8 +6,12 @@ servers = [
     {"name": "Compaq (NixOS)", "ip": "192.168.0.109", "user": "server"}
 ]
 
+
+print("")
+print(f"\n{'='*40}")
+print("")
+
 for server in servers:
-    print(f"\n{'='*40}")
     print(f"{server['name']} ({server['ip']})")
     
     command = ["ssh", f"{server['user']}@{server['ip']}", "docker ps"]
@@ -18,6 +22,10 @@ for server in servers:
         print(result.stdout)
     else:
         print(f"{result.stderr}")
+
+    
+print("")
+print(f"\n{'='*40}")
 
 print("")
 print("++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++")
