@@ -387,7 +387,7 @@
 
   stylix.enable = true;
 
-  stylix.image = ./assets/callage.jpg;
+  stylix.image = ./assets/nix.png;
 
   stylix.polarity = "dark";
 
