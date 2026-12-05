@@ -387,7 +387,7 @@
 
   stylix.enable = true;
 
-  stylix.image = ./assets/3.jpg;
+  stylix.image = ./assets/gruvbox.png;
 
   stylix.polarity = "dark";
 
