@@ -387,7 +387,7 @@
 
   stylix.enable = true;
 
-  stylix.image = ./assets/nix.png;
+  stylix.image = ./assets/trash.png;
 
   stylix.polarity = "dark";
 
