@@ -386,9 +386,7 @@
   # ============================================
 
   stylix.enable = true;
-
-  stylix.image = ./assets/gruvbox.png;
-
+  stylix.image = ./assets/nika.png;
   stylix.polarity = "dark";
 
   stylix.fonts.monospace = {
