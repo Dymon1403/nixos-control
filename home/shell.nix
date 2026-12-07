@@ -9,6 +9,9 @@
       home = "ssh server@192.168.0.228";
       ss = "sudo nixos-rebuild switch --flake .#thinkpad";
       dop = "ssh server@192.168.0.109";
+      bt = "bluetoothctl";
+      ff = "fastfetch";
+      pushall = "git push origin master && git push forgejo master";
 
     };
 
