@@ -67,28 +67,6 @@
   services.openssh.enable = true;
    
   # ============================================
-  # Bash_Aliases
-  # ============================================
-
-  environment.shellAliases = {
-
-            ls = "ls --color=auto";
-            grep = "grep --color=auto";
-            bt = "bluetoothctl";
-            ff = "fastfetch";
-            cm = "cmus";
-            home = "ssh server@192.168.0.228";
-            dop = "ssh server@192.168.0.109";
-            nn = "nvim ~/dot/configuration.nix";
-            zap = "./zapret.sh";
-            ss = "sudo nixos-rebuild switch --flake .#thinkpad$";
-            # sleep = "python3 sleep.py";
-            # docker = "python3 docker.py";
-            pushall = "git push origin master && git push forgejo master";
-
-            };
-
-  # ============================================
   # thermald
   # ============================================
   
