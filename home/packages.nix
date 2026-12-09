@@ -9,7 +9,6 @@
     
     atftp
 
-
     waybar
     awww
     waypaper
@@ -72,7 +71,6 @@
     # Apps / Web
     # ============================================
    
-    ddgr
     firefox
     chromium
     telegram-desktop
