@@ -364,7 +364,7 @@
   # ============================================
 
   stylix.enable = true;
-  stylix.image = ./assets/nika.png;
+  stylix.image = ./assets/wallhaven-dpdp5l.png;
   stylix.polarity = "dark";
 
   stylix.fonts.monospace = {
