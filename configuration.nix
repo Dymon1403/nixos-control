@@ -364,7 +364,7 @@
   # ============================================
 
   stylix.enable = true;
-  stylix.image = ./assets/wallhaven-dpdp5l.png;
+  stylix.image = ./assets/nintendo.png;
   stylix.polarity = "dark";
 
   stylix.fonts.monospace = {
