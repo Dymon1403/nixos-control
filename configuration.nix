@@ -273,14 +273,11 @@
     ];
     configureFirewall = false;
     params = [
-       "--dpi-desync=fake,fakedsplit"
-       "--dpi-desync-fooling=badseq"
-       "--dpi-desync-split-pos=1"
-       "--dpi-desync-fake-tls=!"
-       "--dpi-desync-fake-tls-mod=rnd,dupsid"
-
-
+      "--dpi-desync=fakesplit"
+      "--dpi-desync-fooling=md5sig"
+      "--dpi-desync-split-pos=method+2"
     ];
+
   };
 
   # ============================================
