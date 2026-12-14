@@ -386,7 +386,7 @@
   networking.firewall.enable = false;
 
   # ============================================
-  # nfttables
+  # nftables
   # ============================================
 
 #  networking.nftables.enable = true;
