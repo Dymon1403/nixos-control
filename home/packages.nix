@@ -10,11 +10,7 @@
     atftp
     zapret
 
-    waybar
-    awww
-    waypaper
     rofi
-    bibata-cursors
     pywal16
     grim
     slurp
@@ -44,24 +40,10 @@
     # Media
     # ============================================
 
+    sunvox
     mpv
     cava
     ffmpeg
-
-    # ============================================
-    # Dev / Creative
-    # ============================================
-
-     (python3.withPackages (ps: with ps; [
-      openai-whisper
-      python-mpd2
-      sounddevice
-      numpy
-      aiogram
-    ]))
-    
-
-    sunvox
 
     # ============================================
     # File Manager
