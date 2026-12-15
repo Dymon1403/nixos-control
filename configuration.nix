@@ -272,13 +272,13 @@
        "deepseek.com"
 
     ];
+
     configureFirewall = false;
     params = [
       "--dpi-desync=fakesplit"
       "--dpi-desync-fooling=md5sig"
       "--dpi-desync-split-pos=method+2"
     ];
-
   };
 
   # ============================================
