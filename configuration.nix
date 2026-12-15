@@ -362,7 +362,7 @@
   # ============================================
 
   stylix.enable = true;
-  stylix.image = ./assets/nintendo.png;
+  stylix.image = ./assets/red.png;
   stylix.polarity = "dark";
 
   stylix.fonts.monospace = {
