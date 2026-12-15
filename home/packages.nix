@@ -4,7 +4,7 @@
   home.packages = with pkgs; [
     
     # ============================================
-    # Desktop / Wayland
+    # Desktop / i3
     # ============================================
     
     atftp
@@ -20,6 +20,18 @@
     fastfetch
     kazam
     nftables 
+
+    xinit
+    dmenu
+    i3status
+    i3blocks
+    polybar
+    picom
+    feh
+    autotiling
+    flameshot
+    networkmanagerapplet
+    i3lock
 
     # ============================================
     # System / CLI

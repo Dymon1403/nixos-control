@@ -155,27 +155,25 @@
 
   services.xserver.windowManager.i3 = {
     enable = true;
-    extraPackages = with pkgs; [
-      dmenu          
-      i3status      
-      i3blocks     
-    ];
   };
 
-  services.displayManager.defaultSession = "none+i3";
+  
+  services.xserver.exportConfiguration = true;
 
+  services.displayManager = {
+    defaultSession = "none+i3"; 
+  };
 
   # ============================================
   # XDG portals
   # ============================================
 
-  xdg.portal = {
-    enable = true;
-
-    extraPortals = [
-      pkgs.xdg-desktop-portal-hyprland
-    ];
-  };
+  #xdg.portal = {
+  # enable = true;
+  #  extraPortals = [
+  #    pkgs.xdg-desktop-portal-hyprland
+  #  ];
+  #};
 
   # --------------------------------------------
   # Cursor

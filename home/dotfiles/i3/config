@@ -49,7 +49,7 @@ gaps outer 1
 for_window [class="^.*"] border pixel 1
 
 # kill focused window
-bindsym $mod+c kill
+bindsym $mod+Shift+c kill
 
 # alternatively, you can use the cursor keys:
 bindsym $mod+Left focus left
@@ -138,9 +138,8 @@ mode "resize" {
         bindsym $mod+r mode "default"
 }
 
-bindsym $mod+r mode "resize"
 
-bindsym $mod+d exec rofi -show drun -theme /home/dmitrj/.config/rofi/config.rasi
+bindsym $mod+r exec rofi -show drun -theme /home/dmitrj/.config/rofi/config.rasi
 
 
 # flamshot(screenshots)
