@@ -12,24 +12,21 @@
 
     rofi
     pywal16
-    grim
     slurp
-    wl-clipboard
     zathura 
     alacritty 
     fastfetch
     kazam
     nftables 
 
+    maim
+    xclip
     xinit
     dmenu
-    i3status
     i3blocks
     polybar
-    picom
     feh
     autotiling
-    flameshot
     networkmanagerapplet
     i3lock
 
@@ -52,6 +49,7 @@
     # Media
     # ============================================
 
+    ncmpcpp
     sunvox
     mpv
     cava

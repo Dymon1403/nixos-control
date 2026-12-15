@@ -94,7 +94,13 @@
     layout = "us,ru";
     options = "grp:caps_toggle,caps:shift_capslock";
   };
+ 
+  services.xserver.deviceSection = ''
+    Option "TearFree" "true"
+  '';
 
+  services.xserver.videoDrivers = [ "modesetting" ];
+  services.xserver.dpi = 120;
   services.xserver.enable = true;
 
   # ============================================

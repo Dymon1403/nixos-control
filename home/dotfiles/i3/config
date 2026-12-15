@@ -17,8 +17,6 @@ exec_always --no-startup-id wal -R
 
 exec_always --no-startup-id libinput-gestures-setup start
 
-exec_always --no-startup-id polybar main &
-
 # is used in the bar {} block below.
 font pango:monospace 8
 
@@ -111,7 +109,7 @@ bindsym $mod+Shift+9 move container to workspace  $ws9
 bindsym $mod+Shift+0 move container to workspace  $ws10
 
 # reload the configuration file
-bindsym $mod+Shift+c reload
+bindsym $mod+Shift+L reload
 # restart i3 inplace (preserves your layout/session, can be used to upgrade i3)
 bindsym $mod+Shift+r restart
 
@@ -143,35 +141,21 @@ bindsym $mod+r exec rofi -show drun -theme /home/dmitrj/.config/rofi/config.rasi
 
 
 # flamshot(screenshots)
-bindsym $mod+Delete exec flameshot gui
+bindsym $mod+Shift+s exec --no-startup-id maim -s | xclip -selection clipboard -t image/png
 
 # https://github.com/nwg-piotr/autotiling
 exec_always --no-startup-id autotiling
 
 # Keybinds Based formy(KBFM)
-bindsym $mod+q exec alacritty
+bindsym $mod+q exec alacritty -o font.size=9.0
 bindsym $mod+f exec firefox
 bindsym $mod+t exec telegram-desktop
 
 # Stupid shit for stupid kids
 bindsym $mod+l exec kitty
 
-# Start picom compositor
-exec_always picom --config ~/.config/picom/picom.conf
-
-client.focused           $cl_active $cl_active $cl_foreground $cl_active $cl_active
-client.focused_inactive  $cl_inactive $cl_inactive $cl_foreground $cl_inactive $cl_inactive
-client.unfocused         $cl_inactive $cl_inactive $cl_foreground $cl_inactive $cl_inactive
-client.urgent            $cl_urgent $cl_urgent $cl_foreground $cl_urgent $cl_urgent
-client.focused           $cl_active $cl_active $cl_foreground $cl_active $cl_active
-client.focused_inactive  $cl_inactive $cl_inactive $cl_foreground $cl_inactive $cl_inactive
-client.unfocused         $cl_inactive $cl_inactive $cl_foreground $cl_inactive $cl_inactive
-client.urgent            $cl_urgent $cl_urgent $cl_foreground $cl_urgent $cl_urgent
-client.placeholder       #000000 #0c0c0c #ffffff #000000 #0c0c0c
-client.background        #0c0c0c
 
 # ThinkPad`s Bindkeys (Fn + ..) 
-
 bindsym XF86AudioRaiseVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ +5%
 bindsym XF86AudioLowerVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ -5%
 bindsym XF86AudioMute        exec --no-startup-id pactl set-sink-mute   @DEFAULT_SINK@ toggle
