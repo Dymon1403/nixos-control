@@ -96,7 +96,6 @@
   };
 
   services.xserver.enable = true;
-  services.xserver.windowManager.dwm.enable = true;
 
   # ============================================
   # User
@@ -149,10 +148,22 @@
   # Hyprland
   # ============================================
 
-  programs.hyprland = {
+  #programs.hyprland = {
+  #  enable = true;
+  #  xwayland.enable = true;
+  #};
+
+  services.xserver.windowManager.i3 = {
     enable = true;
-    xwayland.enable = true;
+    extraPackages = with pkgs; [
+      dmenu          
+      i3status      
+      i3blocks     
+    ];
   };
+
+  services.displayManager.defaultSession = "none+i3";
+
 
   # ============================================
   # XDG portals
