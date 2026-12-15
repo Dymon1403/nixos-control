@@ -9,6 +9,7 @@
     ./dunst.nix
     ./shell.nix
     ./rofi.nix
+    ./xssession.nix
   ];
 
 
