@@ -19,12 +19,12 @@
     kazam
     nftables 
 
+    (polybar.override { i3Support = true; })    
     maim
     xclip
     xinit
     dmenu
     i3blocks
-    polybar
     feh
     autotiling
     networkmanagerapplet
@@ -49,7 +49,6 @@
     # Media
     # ============================================
 
-    ncmpcpp
     sunvox
     mpv
     cava

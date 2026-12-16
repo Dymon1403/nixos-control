@@ -10,6 +10,7 @@
     ./shell.nix
     ./rofi.nix
     ./xssession.nix
+    ./ncmpcpp.nix
   ];
 
 

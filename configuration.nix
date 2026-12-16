@@ -329,6 +329,12 @@
           type = "pipewire";
           name = "PipeWire Output";
         }
+        {
+          type = "fifo";
+          name = "Visualizer feed";
+          path = "/tmp/mpd.fifo";
+          format = "44100:16:2";
+        }
       ];
     };
   };
