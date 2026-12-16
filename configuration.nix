@@ -94,14 +94,9 @@
     layout = "us,ru";
     options = "grp:caps_toggle,caps:shift_capslock";
   };
- 
-  services.xserver.deviceSection = ''
-    Option "TearFree" "true"
-  '';
 
-  services.xserver.videoDrivers = [ "modesetting" ];
-  services.xserver.dpi = 120;
   services.xserver.enable = true;
+  services.xserver.windowManager.dwm.enable = true;
 
   # ============================================
   # User
@@ -154,32 +149,22 @@
   # Hyprland
   # ============================================
 
-  #programs.hyprland = {
-  #  enable = true;
-  #  xwayland.enable = true;
-  #};
-
-  services.xserver.windowManager.i3 = {
+  programs.hyprland = {
     enable = true;
-  };
-
-  
-  services.xserver.exportConfiguration = true;
-
-  services.displayManager = {
-    defaultSession = "none+i3"; 
+    xwayland.enable = true;
   };
 
   # ============================================
   # XDG portals
   # ============================================
 
-  #xdg.portal = {
-  # enable = true;
-  #  extraPortals = [
-  #    pkgs.xdg-desktop-portal-hyprland
-  #  ];
-  #};
+  xdg.portal = {
+    enable = true;
+
+    extraPortals = [
+      pkgs.xdg-desktop-portal-hyprland
+    ];
+  };
 
   # --------------------------------------------
   # Cursor
@@ -329,12 +314,6 @@
           type = "pipewire";
           name = "PipeWire Output";
         }
-        {
-          type = "fifo";
-          name = "Visualizer feed";
-          path = "/tmp/mpd.fifo";
-          format = "44100:16:2";
-        }
       ];
     };
   };
@@ -424,3 +403,4 @@
   system.stateVersion = "26.05";
 
 }
+

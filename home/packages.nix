@@ -4,31 +4,21 @@
   home.packages = with pkgs; [
     
     # ============================================
-    # Desktop / i3
+    # Desktop / Wayland
     # ============================================
-    
-    atftp
-    zapret
 
+    waybar
+    awww
+    waypaper
     rofi
+    bibata-cursors
     pywal16
+    grim
     slurp
+    wl-clipboard
     zathura 
     alacritty 
     fastfetch
-    kazam
-    nftables 
-
-    (polybar.override { i3Support = true; })    
-    maim
-    xclip
-    xinit
-    dmenu
-    i3blocks
-    feh
-    autotiling
-    networkmanagerapplet
-    i3lock
 
     # ============================================
     # System / CLI
@@ -39,7 +29,6 @@
     fd
     ripgrep
     curl
-    tcpdump
     wget
     unzip
     tailscale
@@ -49,10 +38,24 @@
     # Media
     # ============================================
 
-    sunvox
     mpv
     cava
     ffmpeg
+
+    # ============================================
+    # Dev / Creative
+    # ============================================
+
+     (python3.withPackages (ps: with ps; [
+      openai-whisper
+      python-mpd2
+      sounddevice
+      numpy
+      aiogram
+    ]))
+    
+
+    sunvox
 
     # ============================================
     # File Manager
@@ -63,9 +66,8 @@
     # ============================================
     # Apps / Web
     # ============================================
-   
+
     firefox
-    chromium
     telegram-desktop
     discord
 

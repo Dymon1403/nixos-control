@@ -9,13 +9,11 @@
     ./dunst.nix
     ./shell.nix
     ./rofi.nix
-    ./xssession.nix
-    ./ncmpcpp.nix
   ];
 
 
   home.packages = [
-    (pkgs.writeShellScriptBin "w" ''
+    (pkgs.writeShellScriptBin "wake" ''
       exec ${pkgs.python3}/bin/python3 ${../scripts/wake.py} "$@"
     '')
   ];
@@ -25,8 +23,8 @@
     ".local/bin/wal".source = ../scripts/wal.py;
     ".local/bin/wal".executable = true;
 
-    ".local/bin/s".source = ../scripts/sleep.py;
-    ".local/bin/s".executable = true;
+    ".local/bin/sleep".source = ../scripts/sleep.py;
+    ".local/bin/sleep".executable = true;
 
     ".local/bin/docker".source = ../scripts/docker.py;
     ".local/bin/docker".executable = true;
