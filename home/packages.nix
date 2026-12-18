@@ -6,6 +6,9 @@
     # ============================================
     # Desktop / Wayland
     # ============================================
+    
+    atftp
+    zapret
 
     waybar
     awww
@@ -19,6 +22,8 @@
     zathura 
     alacritty 
     fastfetch
+    kazam
+    nftables 
 
     # ============================================
     # System / CLI
@@ -29,6 +34,7 @@
     fd
     ripgrep
     curl
+    tcpdump
     wget
     unzip
     tailscale
@@ -54,6 +60,7 @@
       aiogram
     ]))
     
+
     sunvox
 
     # ============================================
@@ -65,8 +72,9 @@
     # ============================================
     # Apps / Web
     # ============================================
-
+   
     firefox
+    chromium
     telegram-desktop
     discord
 
