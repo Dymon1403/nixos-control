@@ -363,7 +363,7 @@
   # ============================================
 
   stylix.enable = true;
-  stylix.image = ./assets/red.png;
+  stylix.image = ./assets/wallhaven-2yxe2x.jpg;
   stylix.polarity = "dark";
 
   stylix.fonts.monospace = {
