@@ -27,6 +27,7 @@
   networking.hostName = "thinkpad";
   networking.networkmanager.enable = true;
   networking.enableIPv6 = false;
+  networking.firewall.trustedInterfaces = [ "tun0" ];
 
   # ============================================
   # Thinkfan
@@ -242,7 +243,19 @@
     playerctl
 
   ];
-    
+
+  programs.nix-ld = {
+    enable = true;
+    libraries = with pkgs; [
+      zlib
+      openssl
+      curl
+      libx11
+      libxext
+      libxcb
+    ];
+  };
+
   # --------------------------------------------
   # Fonts
   # --------------------------------------------
@@ -337,7 +350,8 @@
   # ============================================
 
   nixpkgs.config.allowUnfree = true;
-    
+  nixpkgs.config.allowUnsupportedSystem = true;
+
   boot.binfmt.registrations.appimage = {
     wrapInterpreterInShell = false;
     interpreter = "${pkgs.appimage-run}/bin/appimage-run";
@@ -363,7 +377,7 @@
   # ============================================
 
   stylix.enable = true;
-  stylix.image = ./assets/7.png;
+  stylix.image = ./assets/3.jpg;
   stylix.polarity = "dark";
 
   stylix.fonts.monospace = {
