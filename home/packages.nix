@@ -23,7 +23,8 @@
     alacritty 
     fastfetch
     kazam
-    nftables 
+    nftables
+    vial
 
     # ============================================
     # System / CLI
