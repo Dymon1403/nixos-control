@@ -48,7 +48,6 @@ in
         background-color = mkLiteral "#${c.base00}E6"; 
       };
 
-
       };
     };
   }
