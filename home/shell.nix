@@ -37,8 +37,6 @@
     enableBashIntegration = true;
   };
 
-  
-
   programs.alacritty = {
     enable = true;
 
