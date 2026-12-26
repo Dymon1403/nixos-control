@@ -6,7 +6,7 @@
     
     shellAliases = {
      
-      home = "ssh server@192.168.0.228";
+      home = "ssh server@192.168.10.215";
       ss = "sudo nixos-rebuild switch --flake .#thinkpad";
       dop = "ssh server@192.168.0.109";
       bt = "bluetoothctl";
