@@ -7,7 +7,6 @@
   
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
-
   # ============================================
   # ExFat
   # ============================================
@@ -127,6 +126,7 @@
   # ============================================
 
   hardware.enableRedistributableFirmware = true;
+  hardware.steam-hardware.enable = true;
 
   # ============================================
   # Graph for Graph
